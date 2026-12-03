@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"><title>Dashboard | SecureGate 2FA</title></head>
+<body data-page="dashboard">
+<header class="nav" id="siteNav"></header>
+<main class="container dash">
+  <div class="dash-head">
+    <div><h1 id="welcome">Welcome!</h1><p class="muted">You passed both authentication factors.</p></div>
+    <button class="btn btn-ghost" id="logoutBtn">Log out</button>
+  </div>
+  <div class="dash-grid">
+    <div class="glass card stat span4"><div class="label">Authentication status</div><div class="value"><span class="badge">Verified</span></div><small>Password and OTP confirmed</small></div>
+    <div class="glass card stat span4"><div class="label">Security status</div><div class="value"><span class="badge">Protected</span></div><small>2FA is active for this session</small></div>
+    <div class="glass card stat span4"><div class="label">Session expires in</div><div class="value" id="sessionTimer">10:00</div><small>You are logged out automatically</small></div>
+    <div class="glass card profile span5"><h2>Profile</h2>
+      <dl><dt>Full name</dt><dd id="pName"></dd><dt>Username</dt><dd id="pUser"></dd><dt>Email</dt><dd id="pEmail"></dd><dt>Member since</dt><dd id="pSince"></dd><dt>Logged in</dt><dd id="loginTime"></dd></dl></div>
+    <div class="glass card span7"><h2>Recent authentication activity</h2><ul class="activity" id="activityList"></ul></div>
+  </div>
+</main>
+<script src="script.js"></script></body></html>

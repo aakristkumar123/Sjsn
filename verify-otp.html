@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"><title>Verify OTP | SecureGate 2FA</title></head>
+<body data-page="verify">
+<header class="nav" id="siteNav"></header>
+<main class="auth-wrap"><div class="glass auth-card">
+  <h1>Enter your code</h1><p class="sub">Step 2 of 2: type the 6-digit one-time code.</p>
+  <div class="demo"><b>DEMO MODE: your OTP is</b><div class="demo-code" id="demoOtp">------</div><small>In a real system this code would be sent by email or SMS.</small></div>
+  <form id="otpForm" novalidate>
+    <div class="otp-row" role="group" aria-label="One-time code">
+      <input class="otp-box" inputmode="numeric" maxlength="1" autocomplete="one-time-code" aria-label="Digit 1">
+      <input class="otp-box" inputmode="numeric" maxlength="1" aria-label="Digit 2">
+      <input class="otp-box" inputmode="numeric" maxlength="1" aria-label="Digit 3">
+      <input class="otp-box" inputmode="numeric" maxlength="1" aria-label="Digit 4">
+      <input class="otp-box" inputmode="numeric" maxlength="1" aria-label="Digit 5">
+      <input class="otp-box" inputmode="numeric" maxlength="1" aria-label="Digit 6">
+    </div>
+    <div class="timer"><span>Code expires in <strong id="timerText">1:00</strong></span><span>Attempts left: <strong id="attemptsLeft">3</strong></span></div>
+    <div class="timer-track"><span id="timerBar"></span></div>
+    <p class="otp-status" id="otpStatus" role="alert"></p>
+    <button class="btn btn-primary btn-block" id="verifyBtn" type="submit">Verify code</button>
+    <div class="otp-actions"><button type="button" class="link-btn" id="resendBtn">Resend OTP</button><button type="button" class="link-btn" id="cancelBtn">Back to login</button></div>
+  </form>
+</div></main>
+<script src="script.js"></script></body></html>

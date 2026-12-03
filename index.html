@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"><title>Two-Factor Authentication System | SecureGate 2FA</title>
+<meta name="description" content="Two-Factor Authentication System using password and OTP verification."></head>
+<body data-page="home">
+<header class="nav" id="siteNav"></header>
+<main>
+<section class="container hero">
+  <div class="hero-copy">
+    <h1>Two-Factor Authentication System</h1>
+    <p class="lead">Two-factor authentication (2FA) protects an account with two proofs of identity: something you know, your password, and something you receive, a one-time code. A stolen password alone is no longer enough to get in.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="register.html">Get Started</a>
+      <a class="btn btn-ghost" href="login.html">Login</a>
+      <a class="btn btn-ghost" href="register.html">Register</a>
+    </div>
+  </div>
+  <div class="glass mock" aria-hidden="true">
+    <div class="mock-row done"><span class="dot">&#10003;</span><div><b>Step 1: Password</b><small>Credentials verified</small></div></div>
+    <div class="mock-row"><span class="dot live">2</span><div><b>Step 2: One-time code</b><small>Expires in 60 seconds</small></div></div>
+    <div class="mock-otp"><span>4</span><span>8</span><span>2</span><span>9</span><span class="caret"></span><span></span></div>
+    <div class="mock-foot">Demo mode: the code is shown on screen, no email server needed</div>
+  </div>
+</section>
+
+<section class="container section" id="features">
+  <div class="section-head"><h2>What this demo includes</h2><p class="muted">Every part of a real 2FA login flow, built with HTML, CSS and vanilla JavaScript only.</p></div>
+  <div class="grid-3">
+    <div class="glass card"><div class="icon-chip">&#128273;</div><h3>Password sign-in</h3><p>Registration with validation, a live strength meter, show/hide password and duplicate checks.</p></div>
+    <div class="glass card"><div class="icon-chip">&#128241;</div><h3>6-digit OTP</h3><p>A random code is generated for each login and checked in six auto-focusing input boxes.</p></div>
+    <div class="glass card"><div class="icon-chip">&#9201;</div><h3>Expiring codes</h3><p>Every OTP is valid for 60 seconds, with a live countdown and a resend option.</p></div>
+    <div class="glass card"><div class="icon-chip">&#128683;</div><h3>Attempt limits</h3><p>Three wrong codes cancel the login and send the user back to the start.</p></div>
+    <div class="glass card"><div class="icon-chip">&#128737;</div><h3>Protected dashboard</h3><p>The dashboard opens only with a verified session and signs out automatically after 10 minutes.</p></div>
+    <div class="glass card"><div class="icon-chip">&#128221;</div><h3>Activity log</h3><p>Sign-ins, failed attempts and logouts are recorded and shown on the dashboard.</p></div>
+  </div>
+</section>
+
+<section class="container section" id="how">
+  <div class="section-head"><h2>How 2FA works</h2><p class="muted">Four steps from the login form to a verified session.</p></div>
+  <div class="steps">
+    <div class="glass step"><h3>Enter credentials</h3><p>The user submits a username or email and a password.</p></div>
+    <div class="glass step"><h3>Check the password</h3><p>The password hash is compared with the saved account.</p></div>
+    <div class="glass step"><h3>Receive an OTP</h3><p>A random 6-digit code is created and valid for 60 seconds.</p></div>
+    <div class="glass step"><h3>Verify and enter</h3><p>The correct code creates a session and opens the dashboard.</p></div>
+  </div>
+</section>
+
+<section class="container section" id="benefits">
+  <div class="section-head"><h2>Security benefits</h2><p class="muted">Why a second factor matters.</p></div>
+  <div class="benefits">
+    <div class="glass benefit"><span class="tick">&#10003;</span><div><b>Stops stolen-password logins</b><p>An attacker with only the password cannot pass the second step.</p></div></div>
+    <div class="glass benefit"><span class="tick">&#10003;</span><div><b>Limits guessing</b><p>Short-lived codes and three attempts make brute force impractical.</p></div></div>
+    <div class="glass benefit"><span class="tick">&#10003;</span><div><b>Reduces phishing damage</b><p>A leaked password is not enough to take over the account.</p></div></div>
+    <div class="glass benefit"><span class="tick">&#10003;</span><div><b>Builds user trust</b><p>Visible verification and activity history show the account is protected.</p></div></div>
+  </div>
+</section>
+
+<section class="container"><div class="glass cta"><h2>Try the full login flow</h2><p>Create an account, log in, and enter the demo code to reach the dashboard.</p><a class="btn btn-primary" href="register.html">Create an account</a></div></section>
+</main>
+<footer class="footer"><div class="container">Two-Factor Authentication System Using Password and OTP Verification. Educational frontend demo.</div></footer>
+<script src="script.js"></script></body></html>

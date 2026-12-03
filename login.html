@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"><title>Login | SecureGate 2FA</title></head>
+<body data-page="login">
+<header class="nav" id="siteNav"></header>
+<main class="auth-wrap"><div class="glass auth-card">
+  <h1>Log in</h1><p class="sub">Step 1 of 2: confirm your password.</p>
+  <form id="loginForm" novalidate>
+    <div class="field"><label for="identifier">Username or email</label><input class="input" id="identifier" autocomplete="username" placeholder="aarav_01 or you@example.com"><span class="error" id="err-identifier"></span></div>
+    <div class="field"><label for="loginPassword">Password</label>
+      <div class="input-wrap"><input class="input" id="loginPassword" type="password" autocomplete="current-password" placeholder="Your password"><button type="button" class="toggle-pw" data-target="loginPassword">Show</button></div>
+      <span class="error" id="err-loginPassword"></span></div>
+    <div class="row"><label class="check"><input type="checkbox" id="remember"> Remember me</label><button type="button" class="link-btn" id="forgotBtn">Forgot password?</button></div>
+    <button class="btn btn-primary btn-block" type="submit">Log in</button>
+  </form>
+  <p class="alt">New here? <a href="register.html">Create an account</a></p>
+</div></main>
+
+<div class="modal" id="resetModal" role="dialog" aria-modal="true" aria-labelledby="resetTitle">
+  <div class="glass auth-card">
+    <h1 id="resetTitle" style="font-size:1.5rem">Reset password</h1>
+    <p class="sub">Demo mode: with no email server, you can set a new password right here.</p>
+    <form id="resetForm" novalidate>
+      <div class="field"><label for="resetEmail">Account email</label><input class="input" id="resetEmail" type="email" placeholder="you@example.com"><span class="error" id="err-resetEmail"></span></div>
+      <div class="field"><label for="resetPassword">New password</label>
+        <div class="input-wrap"><input class="input" id="resetPassword" type="password" autocomplete="new-password" placeholder="New strong password"><button type="button" class="toggle-pw" data-target="resetPassword">Show</button></div>
+        <span class="error" id="err-resetPassword"></span></div>
+      <div class="modal-actions"><button class="btn btn-primary" type="submit">Update password</button><button class="btn btn-ghost" type="button" id="closeReset">Cancel</button></div>
+    </form>
+  </div>
+</div>
+<script src="script.js"></script></body></html>
